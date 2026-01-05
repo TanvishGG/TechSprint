@@ -1,0 +1,25 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "krishi-sakhi-ec514",
+                    "appId": "1:854254730184:android:89d01ad1193f60d35a9efd",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "krishi-sakhi-ec514",
+                    "configurations": {
+                        "android": "1:854254730184:android:89d01ad1193f60d35a9efd",
+                        "ios": "1:854254730184:ios:c59648f05824e5775a9efd",
+                        "macos": "1:854254730184:ios:c59648f05824e5775a9efd",
+                        "web": "1:854254730184:web:c6f254c4b6a899e15a9efd",
+                        "windows": "1:854254730184:web:da7a42940558edd85a9efd"
+                    }
+                }
+            }
+        }
+    }
+}

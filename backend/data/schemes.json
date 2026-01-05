@@ -1,0 +1,834 @@
+[
+  {
+    "name": "Agriculture Infrastructure Fund",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "12-06-2024",
+    "objectives": [
+      "To mobilize a medium - long term debt financing facility for investment in viable projects for post-harvest management infrastructure and community farming assets.",
+      "To provide financial support for creating post-harvest management infrastructure at farm-gate and aggregation points.",
+      "To enable farmers to get greater value for their produce as they will be able to store and sell at higher prices, reduce wastage, and increase processing and value addition.",
+      "To improve market access and reduce post-harvest losses, thereby increasing farmers' income.",
+      "To promote agri-entrepreneurship and attract private investment in the agriculture sector."
+    ],
+    "eligibility": [
+      "Farmers (individual or group of farmers like FPOs, SHGs, JLGs, Multipurpose Cooperative Societies, Marketing Cooperative Societies, Federations of FPOs, etc.)",
+      "Primary Agricultural Credit Societies (PACS)",
+      "Agri-entrepreneurs",
+      "Start-ups",
+      "Self Help Groups (SHGs)",
+      "Joint Liability Groups (JLGs)",
+      "Multipurpose Cooperative Societies",
+      "Marketing Cooperative Societies",
+      "Federations of Farmers Producer Organizations",
+      "State Agencies/APMCs (Agriculture Produce Market Committees)",
+      "Central/State government sponsored Public Private Partnership (PPP) projects"
+    ],
+    "benefits": [
+      "Interest subvention of 3% per annum on all loans up to a limit of Rs. 2 crore. This subvention is available for a maximum period of 7 years.",
+      "Credit Guarantee coverage under the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) scheme for loans up to Rs. 2 crore. The fee for this coverage is borne by the Government.",
+      "Financial support for various post-harvest infrastructure projects and community farming assets.",
+      "Provides a total fund size of Rs. 1 Lakh Crore over a period of four years (FY2020 to FY2023).",
+      "Access to institutional credit for long-term investments in agricultural infrastructure."
+    ],
+    "application_process": [
+      "Applicants can register and apply online through the dedicated AIF portal (agriinfra.dac.gov.in).",
+      "Submit a detailed project proposal outlining the nature of the project, estimated cost, and expected benefits.",
+      "Apply for a loan from eligible financial institutions (Scheduled Commercial Banks, Cooperative Banks, Regional Rural Banks (RRBs), Small Finance Banks (SFBs), Non-Banking Financial Companies (NBFCs), National Cooperative Development Corporation (NCDC), etc.) through the portal.",
+      "Banks/Financial Institutions evaluate the project proposal and sanction the loan based on viability.",
+      "Once the loan is sanctioned, the interest subvention and credit guarantee benefits are automatically linked and disbursed as per scheme guidelines."
+    ],
+    "funding": "The scheme is a Central Sector Scheme. It provides a debt financing facility of Rs. 1 Lakh Crore. The Government of India provides the interest subvention of 3% and bears the cost of credit guarantee coverage under the CGTMSE scheme. Loans are facilitated through scheduled commercial banks, cooperative banks, RRBs, SFBs, NBFCs, NCDC, etc.",
+    "contact_info": "For detailed information, refer to the AIF portal (agriinfra.dac.gov.in) or contact the Ministry of Agriculture & Farmers Welfare.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "PM-Kisan Samman Nidhi",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "28-12-2023",
+    "objectives": [
+      "To supplement the financial needs of all landholding farmer families across the country.",
+      "To enable them to procure various inputs related to agriculture and allied activities, as well as their household needs.",
+      "To protect them from falling into the clutches of moneylenders for meeting such expenses and ensure their agricultural practices continue."
+    ],
+    "eligibility": {
+      "eligible": [
+        "All landholding farmer families (defined as a family comprising of husband, wife, and minor children) who own cultivable land as per the land records of the concerned State/UT."
+      ],
+      "excluded_categories": [
+        "All institutional landholders.",
+        "Former and present holders of Constitutional posts.",
+        "Former and present Ministers/State Ministers and former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.",
+        "All serving or retired officers and employees of Central/State Government Ministries/Offices/Departments and their field units, Central or State Public Sector Undertakings and Attached offices/ Autonomous Institutions under Government, as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV/Group D employees).",
+        "All superannuated/retired pensioners whose monthly pension is \u20b910,000/- or more (Excluding Multi-Tasking Staff / Class IV/Group D employees).",
+        "All persons who paid Income Tax in the last assessment year.",
+        "Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with professional bodies and carrying out profession by undertaking practices."
+      ]
+    },
+    "benefits": [
+      "Financial benefit of \u20b96,000/- per annum per farmer family.",
+      "Paid in three equal installments of \u20b92,000/- each, every four months (April-July, August-November, December-March).",
+      "The amount is directly transferred into the bank accounts of the eligible beneficiaries through Direct Benefit Transfer (DBT) mode."
+    ],
+    "application_process": [
+      "**Self-registration:** Farmers can register themselves through the 'Farmers Corner' available on the PM-Kisan portal (pmkisan.gov.in) using their Aadhaar number and Bank Account details.",
+      "**Common Service Centres (CSCs):** Farmers can also visit their nearest CSCs for registration after paying a nominal fee.",
+      "**Local Revenue Officials/Patwari/Nodal Officer (PM-Kisan) nominated by the State Governments:** Farmers can submit their application to these officials.",
+      "**Verification:** The State/UT Government verifies the eligibility of the farmer against the exclusion criteria and existing land records.",
+      "**Aadhaar Seeding:** Bank accounts of beneficiaries are mandatorily seeded with Aadhaar for direct fund transfer."
+    ],
+    "funding": "This is a Central Sector Scheme, with 100% funding provided by the Government of India.",
+    "contact_info": "",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "ATMA",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "04-04-2025",
+    "objectives": [
+      "To facilitate decentralized decision making in agricultural extension, making it farmer-centric and demand-driven.",
+      "To integrate technology dissemination efforts from different line departments (Agriculture, Horticulture, Animal Husbandry, Fisheries, etc.) under a single umbrella.",
+      "To promote farming systems approach rather than a purely commodity approach.",
+      "To encourage farmer participation in the management of agricultural extension programs through Farmer Interest Groups (FIGs) and Commodity Interest Groups (CIGs).",
+      "To strengthen research-extension-farmer linkages.",
+      "To promote public-private partnerships in technology dissemination.",
+      "To ensure gender mainstreaming by involving women farmers in extension activities.",
+      "To increase the access of farmers to information, knowledge, and appropriate technologies."
+    ],
+    "eligibility": "The scheme is primarily for farmers, farm women, landless laborers, rural youth, and other stakeholders involved in agriculture and allied sectors. Eligibility for specific interventions within ATMA often depends on local needs and priorities identified by the ATMA governing board. Generally, farmers willing to adopt new technologies and practices are eligible to participate in various programs and activities organized by ATMA.",
+    "benefits": [
+      "Access to the latest agricultural technologies and best practices through demonstrations, training, and exposure visits.",
+      "Capacity building of farmers and extension functionaries.",
+      "Formation and strengthening of Farmer Interest Groups (FIGs) and Commodity Interest Groups (CIGs) for collective action and better access to resources.",
+      "Advisory services on crop production, animal husbandry, fisheries, and other allied sectors.",
+      "Financial support for specific activities related to technology dissemination and adoption, often through farmer groups.",
+      "Increased opportunities for farmers to interact with scientists and extension specialists.",
+      "Promotion of diversified farming systems and value addition."
+    ],
+    "application_process": "Farmers do not 'apply' for ATMA in the traditional sense with a single application form. Instead, ATMA operates through a network of Block Technology Managers (BTMs) and Assistant Technology Managers (ATMs) at the block level. Farmers can participate by:\n*   Contacting their local Block Technology Manager (BTM) or Assistant Technology Manager (ATM).\n*   Joining or forming Farmer Interest Groups (FIGs) or Commodity Interest Groups (CIGs) facilitated by ATMA.\n*   Attending various training programs, demonstrations, Kissan Melas, and farmer field schools organized by ATMA in their block or district.\n*   Expressing their needs and interests to the extension functionaries during village-level meetings or farm visits. The selection for specific interventions (e.g., training, exposure visit) is often based on the needs assessment conducted by the ATMA units.",
+    "funding": "ATMA is implemented as a Centrally Sponsored Scheme under the 'Support to State Extension Programmes for Extension Reforms' component. The funding pattern is as follows:\n*   **General States:** 60% Central Share, 40% State Share.\n*   **North Eastern & Himalayan States:** 90% Central Share, 10% State Share.\n*   **Union Territories:** 100% Central Share.",
+    "contact_info": "Contact information typically includes the District Agricultural Office or the specific ATMA office at the district level. Details for Block Technology Managers (BTMs) and Assistant Technology Managers (ATMs) are available at the block agriculture offices. The Ministry of Agriculture & Farmers Welfare website (agriwelfare.gov.in) provides overarching information, and state agriculture department websites often list district/block level contacts for ATMA.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "AGMARKNET",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "14-03-2014",
+    "objectives": [
+      "To provide an online network for the dissemination of real-time market information and prices for agricultural commodities across various markets.",
+      "To help farmers make informed decisions regarding when and where to sell their produce, thereby improving their bargaining power.",
+      "To integrate agricultural markets across the country, facilitating a more efficient and transparent marketing system.",
+      "To promote transparency in agricultural marketing operations, reducing information asymmetry between farmers and traders.",
+      "To reduce post-harvest losses and improve price realization for farmers, ultimately enhancing their income.",
+      "To enable the Directorate of Marketing and Inspection (DMI) to effectively monitor and analyze price trends and market dynamics."
+    ],
+    "eligibility": [
+      "Farmers: Are the primary beneficiaries who utilize the market information to make selling decisions.",
+      "Traders: Can also benefit from the real-time market data for their business operations.",
+      "Agricultural Produce Market Committees (APMCs): Are connected to the AGMARKNET portal to upload and disseminate market information.",
+      "State Agricultural Marketing Boards/Departments: Play a crucial role in implementing and overseeing the scheme at the state level."
+    ],
+    "benefits": [
+      "Access to real-time information on prices and arrivals of various agricultural commodities from different markets.",
+      "Improved bargaining power for farmers due to better knowledge of market rates.",
+      "Better price realization for farmers' produce by enabling them to choose the optimal selling time and location.",
+      "Reduction in exploitation by intermediaries due to increased transparency in transactions.",
+      "Facilitates market-led production decisions for farmers based on prevailing market demands and prices.",
+      "Information is disseminated through the AGMARKNET portal (www.agmarknet.gov.in), display boards at APMCs, SMS services, and other local dissemination channels."
+    ],
+    "application_process": "AGMARKNET is an information dissemination network, not a direct subsidy scheme requiring individual farmer applications for financial aid.\n\nFor Farmers:\n1. Farmers can access the market information directly through the official AGMARKNET portal (www.agmarknet.gov.in).\n2. Information is also displayed on electronic display boards at various Agricultural Produce Market Committees (APMCs) across the country.\n3. Market data may be available through SMS services or kiosks set up in rural areas by various government or private initiatives.\n\nFor APMCs/State Marketing Boards:\n1. APMCs are integrated into the AGMARKNET network by the Directorate of Marketing and Inspection (DMI) and the respective State Agricultural Marketing Boards/Departments.\n2. This involves setting up infrastructure for data collection and online entry of daily market prices and arrivals to the central portal. This integration process is managed at the administrative level rather than requiring an 'application' from individual markets.",
+    "funding": "The AGMARKNET scheme is primarily a Centrally Sponsored Scheme or a component of a larger Central Sector Scheme, often falling under the broader 'Integrated Scheme for Agricultural Marketing' (ISAM) or similar programs.\n\n1. The funding for the development, maintenance, and operational costs of the AGMARKNET portal and the network infrastructure is borne by the Central Government.\n2. Costs associated with connecting APMCs, providing hardware/software, and capacity building for data entry personnel are typically covered under the scheme, with potential contributions from State Governments in some components or for local infrastructure.",
+    "contact_info": "Directorate of Marketing and Inspection (DMI)\nMinistry of Agriculture & Farmers Welfare\nGovernment of India\n(Specific contact details like phone numbers or email addresses are generally available on the official AGMARKNET portal or DMI website.)",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Horticulture",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "05-04-2014",
+    "objectives": [
+      "To promote holistic growth of the horticulture sector, covering fruits, vegetables, root and tuber crops, mushrooms, spices, flowers, aromatic plants, cashew, cocoa, and bamboo.",
+      "To enhance horticulture production, augment farmers' income and nutritional security.",
+      "To improve productivity by adopting new technologies and quality planting material.",
+      "To reduce post-harvest losses and improve market access through better storage, processing, and marketing infrastructure.",
+      "To encourage water use efficiency through micro-irrigation systems in horticulture crops.",
+      "To promote organic farming practices, bee-keeping, and integrated pest/nutrient management.",
+      "To develop human resources through skill development and training programs."
+    ],
+    "eligibility": [
+      "Individual Farmers, including small and marginal farmers.",
+      "Farmer Producer Organizations (FPOs) / Farmer Producer Companies (FPCs).",
+      "Self Help Groups (SHGs) and Cooperatives.",
+      "Private Entrepreneurs, for specific components like infrastructure development.",
+      "Applicants must possess valid land titles or lease agreements for the proposed project area.",
+      "Specific eligibility criteria may vary for different components and sub-schemes under the broader horticulture development program (e.g., landholding limits for area expansion)."
+    ],
+    "benefits": [
+      "**Area Expansion:** Financial assistance for planting new orchards and plantations of various horticulture crops, including high-density planting.",
+      "**Protected Cultivation:** Subsidies for construction of polyhouses, greenhouses, shade net houses, plastic tunnels, and installation of mulching.",
+      "**Micro-irrigation:** Support for installation of drip and sprinkler irrigation systems, often linked with Pradhan Mantri Krishi Sinchayee Yojana (PMKSY).",
+      "**Post-Harvest Management:** Financial aid for setting up cold storage units, packhouses, collection centres, refer vans, and primary processing units.",
+      "**Horticulture Mechanization:** Subsidies on specialized horticulture machinery and equipment.",
+      "**Quality Planting Material:** Support for setting up nurseries and tissue culture labs for production of disease-free, quality planting material.",
+      "**Organic Farming & Bee-keeping:** Assistance for organic cultivation, certification, production of bio-agents, and promotion of bee-keeping for pollination and honey production.",
+      "**Market Development:** Support for farmers' markets, market infrastructure, and value addition initiatives.",
+      "Subsidy rates typically range from 35% to 50% of the project cost for general categories, and higher (e.g., 50% to 70%) for specific categories like SC/ST farmers, women farmers, and farmers in North Eastern & Himalayan states for various components, with prescribed ceilings."
+    ],
+    "application_process": [
+      "**Step 1:** Contact the District Horticulture Officer (DHO) / Assistant Horticulture Officer (AHO) or the Horticulture Department at the District/Block level.",
+      "**Step 2:** Obtain application forms or apply online through designated state-specific DBT portals or national portals (if available, e.g., HortNet or state agriculture/horticulture portals).",
+      "**Step 3:** Submit the filled application form along with required documents, which typically include: Aadhaar card, land records (Patta/Khasra/Bhuraj/Lease Agreement), bank passbook (front page), passport-size photographs, caste certificate (if applicable), and project proposals/estimates for specific components.",
+      "**Step 4:** The application undergoes scrutiny, followed by field verification by department officials.",
+      "**Step 5:** Upon approval, financial assistance is disbursed, often directly into the beneficiary's bank account (Direct Benefit Transfer - DBT) in installments, based on the progress of the work."
+    ],
+    "funding": "The scheme, primarily executed through the Mission for Integrated Development of Horticulture (MIDH), is a Centrally Sponsored Scheme with the following funding pattern:\n- **For General States:** 60% share from the Government of India and 40% share from the State Government.\n- **For North Eastern and Himalayan States:** 90% share from the Government of India and 10% share from the State Government.\n- **For Union Territories:** 100% assistance from the Government of India.",
+    "contact_info": "For detailed information, beneficiaries can contact their respective State Horticulture Missions, District Horticulture Officers, or visit the official website of the Ministry of Agriculture & Farmers Welfare (agriwelfare.gov.in) or the dedicated MIDH portal (midh.gov.in or hortnet.gov.in).",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Online Pesticide Registration",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "23-09-2009",
+    "objectives": [
+      "To establish a streamlined, transparent, and efficient online process for the registration of insecticides, pesticides, and their formulations under the Insecticides Act, 1968.",
+      "To ensure timely evaluation and approval of safe, effective, and quality pesticides for agricultural use, thereby safeguarding public health and environment.",
+      "To reduce manual intervention, paperwork, and bureaucratic hurdles, enhancing efficiency in the regulatory system managed by the Central Insecticides Board & Registration Committee (CIBRC).",
+      "To improve the 'Ease of Doing Business' for manufacturers, importers, and formulators of pesticides by providing a centralized digital platform.",
+      "To facilitate faster availability of crucial agricultural inputs (pesticides) to farmers by expediting the registration process."
+    ],
+    "eligibility": [
+      "Manufacturers, importers, or formulators of insecticides and pesticides who intend to register their products for manufacture, import, or sale in India.",
+      "Applicants must comply with all provisions of the Insecticides Act, 1968, and the Insecticides Rules, 1971.",
+      "The pesticide products submitted for registration must meet prescribed quality, safety, and efficacy standards as per regulatory guidelines.",
+      "Applicants must possess the necessary licenses, permissions, technical documentation, and infrastructure as required by law for the respective product and manufacturing/import process."
+    ],
+    "benefits": [
+      "**Faster Processing:** Expedited and time-bound processing of pesticide registration applications compared to traditional manual systems.",
+      "**Enhanced Transparency:** Applicants can track the real-time status of their applications online, fostering greater accountability.",
+      "**Reduced Bureaucracy:** Minimization of physical interaction with government offices and reduction in extensive paperwork.",
+      "**Convenience and Accessibility:** 24/7 access to the registration portal for application submission and status checking from any location.",
+      "**Standardization:** Ensures a uniform and standardized application and evaluation process for all applicants.",
+      "**Quality Input Availability:** By streamlining the registration process, it indirectly helps in ensuring the timely availability of approved and quality pesticides for farmers, supporting agricultural productivity."
+    ],
+    "application_process": [
+      "**Step 1: Access the Portal:** Applicants need to visit the official website of the Central Insecticides Board & Registration Committee (CIBRC) at `cibrc.nic.in`.",
+      "**Step 2: User Registration:** Create a new user account on the portal by providing essential details (e.g., company name, contact person, email, mobile number).",
+      "**Step 3: Application Selection:** Select the appropriate application type for pesticide registration (e.g., Provisional Registration, Regular Registration, Endorsement, etc.).",
+      "**Step 4: Form Filling:** Accurately fill out the comprehensive online application form with all required information pertaining to the pesticide product, applicant company details, technical specifications, safety data, efficacy data, manufacturing process, etc.",
+      "**Step 5: Document Upload:** Upload all mandatory supporting documents in specified digital formats (PDF, JPEG), which typically include company registration documents, technical import/manufacture licenses, quality control reports, bio-efficacy data, toxicity data, residue data, packaging and labelling details, and any required No Objection Certificates (NOCs).",
+      "**Step 6: Fee Payment:** Pay the prescribed registration fee online through the available payment gateway integrated with the portal.",
+      "**Step 7: Submission:** Review the entire application and uploaded documents thoroughly for accuracy and completeness, then electronically submit the application.",
+      "**Step 8: Tracking & Response:** Track the application status online using the provided application ID. Respond promptly to any queries or deficiencies raised by the CIBRC officials during the evaluation process.",
+      "**Step 9: Certificate Issuance:** Upon successful evaluation and approval, the registration certificate is issued, which can often be downloaded digitally from the portal."
+    ],
+    "funding": "This scheme is primarily a regulatory and administrative service and not a financial assistance program involving direct subsidies to farmers or applicants. The operational costs for developing and maintaining the online portal, as well as the regulatory functions of the Central Insecticides Board & Registration Committee (CIBRC), are borne through the budgetary allocations of the Ministry of Agriculture & Farmers Welfare. Applicants pay a prescribed fee for the registration of pesticides, which contributes to government revenue and supports the regulatory framework.",
+    "contact_info": "Central Insecticides Board & Registration Committee (CIBRC)\nDirectorate of Plant Protection, Quarantine & Storage\nMinistry of Agriculture & Farmers Welfare\nNH-IV, Faridabad-121001, Haryana\nWebsite: https://cibrc.nic.in/",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Plant Quarantine Clearance",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "05-01-2011",
+    "objectives": [
+      "To prevent the entry, establishment, and spread of exotic pests, diseases, and weeds into India.",
+      "To facilitate the safe international trade of plants and plant products by ensuring compliance with phytosanitary standards.",
+      "To protect the country's agricultural biodiversity, environment, and food security from invasive alien species.",
+      "To fulfill India's international obligations under the International Plant Protection Convention (IPPC) and the WTO Agreement on Sanitary and Phytosanitary (SPS) Measures.",
+      "To ensure that Indian agricultural exports meet the phytosanitary requirements of importing countries, thereby preventing trade barriers and rejections."
+    ],
+    "eligibility": [
+      "Any individual, firm, or organization involved in the import of plants, plant products, seeds, planting material, bio-control agents, soil, or any other regulated articles as per Plant Quarantine (Regulation of Import into India) Order, 2003 (as amended).",
+      "Any individual, firm, or organization involved in the export of plants, plant products, seeds, or planting material from India that requires a Phytosanitary Certificate for market access to other countries.",
+      "Research institutions requiring clearance for import/export of germplasm or research material."
+    ],
+    "benefits": [
+      "**Pest and Disease Prevention:** Safeguards Indian agriculture from potentially devastating economic losses caused by the introduction of exotic pests, diseases, and weeds.",
+      "**Market Access and Trade Facilitation:** Enables smooth and legitimate international trade by ensuring that imported and exported agricultural commodities comply with national and international phytosanitary regulations, preventing rejections and facilitating market access.",
+      "**Food Security:** Protects domestic crop production and livestock health, thereby contributing to national food security.",
+      "**Environmental and Biodiversity Protection:** Prevents the spread of invasive alien species that can harm indigenous flora and fauna, maintaining ecological balance.",
+      "**Regulatory Compliance:** Provides a structured mechanism for adherence to national laws and international treaties related to plant health and trade."
+    ],
+    "application_process": [
+      "**1. Online Registration & Application:** Applicants (importers/exporters) must register on the Plant Quarantine Information System (PQIS) portal or the National Single Window System (NSWS). Submit an online application for an Import Permit (for regulated articles) or a Phytosanitary Certificate (for exports).",
+      "**2. Documentation Submission:** Upload all necessary documents such as invoice, packing list, bill of lading/airway bill, import/export license, original Phytosanitary Certificate from the exporting country (for imports), and other relevant declarations.",
+      "**3. Inspection and Sampling:** Upon arrival of the consignment (for imports) or prior to dispatch (for exports), designated Plant Quarantine Officers conduct a thorough inspection at approved points of entry/exit. Samples may be drawn for laboratory analysis.",
+      "**4. Laboratory Testing:** Samples are subjected to specialized testing in accredited laboratories for the detection of pests, diseases, and weeds.",
+      "**5. Phytosanitary Treatment (if required):** If any quarantine pests or diseases are detected, the consignment may be subjected to mandatory phytosanitary treatments (e.g., fumigation, hot water treatment) at the importer's/exporter's cost.",
+      "**6. Fee Payment:** Pay the prescribed inspection, testing, and certification fees as per the Plant Quarantine (Regulation of Import into India) Order.",
+      "**7. Issuance of Clearance/Certificate:** Upon satisfactory completion of all procedures, including inspection, testing, and treatment (if applicable), an Import Release Order/Clearance Certificate or a Phytosanitary Certificate is issued, allowing further movement or trade of the consignment."
+    ],
+    "funding": "The Plant Quarantine Clearance is a regulatory service scheme entirely funded by the Central Government, specifically through the budget allocation to the Department of Agriculture & Farmers Welfare, Ministry of Agriculture & Farmers Welfare, for the establishment, infrastructure, operational costs, and personnel of the Plant Quarantine Stations across the country. User fees collected for inspection and certification contribute to government revenue but are not the primary funding source for the regulatory body's operations.",
+    "contact_info": "Contact details of Plant Quarantine Stations (PQS) are available on the website of Directorate of Plant Protection, Quarantine & Storage (DPPQS) under the Ministry of Agriculture & Farmers Welfare. General inquiries can be directed to the DPPQS headquarters.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "DBT in Agriculture",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "12-05-2014",
+    "objectives": [
+      "To ensure timely and direct financial assistance to farmers for various agricultural schemes and subsidies.",
+      "To reduce leakages, corruption, and middlemen in the distribution of agricultural subsidies and benefits.",
+      "To enhance transparency and accountability in government expenditure on welfare schemes for farmers.",
+      "To promote efficient and targeted delivery of benefits by identifying genuine beneficiaries through Aadhaar linkage.",
+      "To modernize the delivery of welfare services and improve the overall efficiency of public fund utilization in the agricultural sector.",
+      "To empower farmers by giving them direct control over their financial assistance, allowing them to purchase inputs from the open market."
+    ],
+    "eligibility": [
+      "Farmers who are eligible under various specific agricultural schemes implemented by the Ministry of Agriculture & Farmers Welfare and other allied ministries.",
+      "Beneficiaries must possess a valid Aadhaar number, which is mandatorily linked to their bank account for receiving direct transfers.",
+      "Eligibility criteria for specific benefits (e.g., landholding size, crop type, socio-economic status) are determined by the individual schemes under which DBT is utilized (e.g., PM-KISAN, PMFBY, subsidies for farm mechanization, seeds, fertilizers).",
+      "Compliance with any other specific requirements of the underlying scheme for which the benefit is being disbursed via DBT."
+    ],
+    "benefits": [
+      "Direct financial transfers for subsidies on agricultural inputs such as fertilizers, seeds, pesticides, and farm machinery.",
+      "Income support benefits, such as those provided under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme.",
+      "Insurance claims and premium subsidies under schemes like the Pradhan Mantri Fasal Bima Yojana (PMFBY).",
+      "Financial assistance for various agricultural development programs, irrigation facilities, and market interventions.",
+      "Reduced waiting periods and bureaucratic hurdles in receiving financial aid.",
+      "Increased purchasing power and autonomy for farmers to procure necessary inputs and services.",
+      "Enhanced transparency ensures that the intended benefit reaches the actual farmer without diversion."
+    ],
+    "application_process": [
+      "The application process for receiving benefits via DBT is tied to the specific agricultural scheme a farmer applies for.",
+      "Farmers need to apply for the respective agricultural scheme (e.g., PM-KISAN, PMFBY, schemes for farm mechanization) through designated channels.",
+      "These channels typically include online portals (e.g., PM-KISAN portal, PMFBY portal), Common Service Centers (CSCs), Krishi Vigyan Kendras (KVKs), or Block Agricultural Offices.",
+      "Required documents generally include Aadhaar card, bank passbook, land records (Patta, Khasra), proof of cultivation, and other scheme-specific documents.",
+      "Once the application for a specific scheme is submitted, it undergoes verification by the relevant state agricultural department or implementing agency.",
+      "Upon approval and confirmation of eligibility for the scheme, the financial benefits are disbursed directly to the farmer's Aadhaar-linked bank account through the DBT platform.",
+      "Farmers should ensure their Aadhaar is linked to their bank account and that the bank account is active for seamless benefit transfer."
+    ],
+    "funding": "The 'DBT in Agriculture' is primarily a payment mechanism and not a standalone scheme with its own dedicated budget. Funding for the financial benefits transferred through DBT comes from the specific agricultural schemes administered by the Ministry of Agriculture & Farmers Welfare and other related ministries. These schemes are typically funded through Central Sector or Centrally Sponsored Schemes, where the financial outlay may involve a central share (100% for Central Sector) or a sharing pattern between the Central and State Governments (e.g., 60:40, 90:10 for Centrally Sponsored Schemes). The overall budget allocated to various agricultural schemes (e.g., PM-KISAN, PMFBY, National Food Security Mission, Sub-Mission on Agricultural Mechanization) collectively constitutes the funds disbursed via DBT.",
+    "contact_info": "For specific scheme-related queries delivered via DBT, farmers should refer to the contact information provided on the respective scheme's official website or approach their local agricultural department, Common Service Centers (CSCs), or Krishi Vigyan Kendras (KVKs). General information can be sought from the Ministry of Agriculture & Farmers Welfare website.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Pradhanmantri Krishi Sinchayee Yojana",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "06-05-2016",
+    "objectives": [
+      "To achieve convergence of investments in irrigation at the farm level.",
+      "To expand cultivable area under assured irrigation (Har Khet ko Pani).",
+      "To improve on-farm water use efficiency to reduce wastage and enhance crop per drop (More Crop Per Drop).",
+      "To enhance adoption of precision irrigation and other water saving technologies (e.g., drip and sprinkler irrigation).",
+      "To enhance recharge of aquifers and introduce sustainable water conservation practices.",
+      "To integrate water source, distribution, and efficient usage to make the best use of water.",
+      "To promote extension activities relating to water harvesting, water management, and crop alignment.",
+      "To explore the feasibility of reusing treated municipal wastewater for irrigation."
+    ],
+    "eligibility": [
+      "All categories of farmers (Small, Marginal, and Large farmers) are eligible to avail benefits under the scheme.",
+      "Farmers cultivating their own land are eligible. Farmers cultivating leased land can also be eligible if they provide necessary documents (lease agreement valid for at least 7 years).",
+      "Members of Self Help Groups (SHGs), Trusts, Cooperative Societies, Producer Farmer Companies (PFCs), and other similar institutions are also eligible to avail assistance for installation of micro-irrigation systems.",
+      "The land for which assistance is sought must have a clear title or valid lease agreement."
+    ],
+    "benefits": [
+      "Financial assistance/subsidy for the installation of micro-irrigation systems (Drip and Sprinkler irrigation).",
+      "The subsidy generally covers 55% of the cost for Small & Marginal farmers and 45% for Other farmers (of the approved unit cost of the micro-irrigation system). States may provide additional top-up subsidies.",
+      "Assistance for various water harvesting structures like farm ponds, check dams, and dug wells.",
+      "Support for primary and secondary storage facilities for water.",
+      "Promotes water conveyance from source to farm and efficient on-farm water management.",
+      "Enhances crop productivity and diversified cropping patterns, leading to increased farmers' income.",
+      "Reduces cultivation cost by saving water, energy, and fertilizers."
+    ],
+    "application_process": [
+      "Farmers interested in applying for the scheme typically have to register on the designated online portal of their respective State Agriculture/Horticulture Department (if available) or apply manually to the District Agriculture/Horticulture Officer.",
+      "Required documents usually include: Aadhaar card, Land ownership documents (RoR/Patta/Khatauni), Bank passbook details, Passport size photograph, Affidavit for land details (if required), Water source proof.",
+      "Upon submission, the application is reviewed by the department officials.",
+      "A physical verification of the farmer's field and water source is conducted by the departmental staff.",
+      "Once approved, the farmer is guided to select and install the micro-irrigation system through empaneled vendors/companies.",
+      "After installation and satisfactory verification by the department, the subsidy amount is disbursed directly to the farmer's bank account (DBT) or paid to the vendor on behalf of the farmer."
+    ],
+    "funding": "The funding pattern for the PMKSY scheme varies by component and state category. For the 'Per Drop More Crop' (PDMC) component, which is managed by the Ministry of Agriculture & Farmers Welfare:\n- Central share of 60% and State share of 40% for General States.\n- Central share of 90% and State share of 10% for North-Eastern States and Himalayan States.\n- 100% Central Assistance for Union Territories.",
+    "contact_info": "State Agriculture/Horticulture Departments; District Agriculture/Horticulture Officers; Ministry of Agriculture & Farmers Welfare, Government of India.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Kisan Call Center",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "01-05-2015",
+    "objectives": [
+      "To provide timely and accurate information and advisory services to the farming community across India.",
+      "To address farmers' queries on various aspects of agriculture and allied sectors, including crop production, horticulture, animal husbandry, fisheries, soil health, plant protection, marketing, government schemes, and weather advisories.",
+      "To leverage information and communication technology (ICT) to bring agricultural knowledge and expertise directly to the farmers' doorstep.",
+      "To act as a single-window solution for all agriculture-related information and advice, bridging the knowledge gap between research institutions/government departments and farmers.",
+      "To facilitate interaction between farmers and agricultural experts (Farm Tele Advisors and Subject Matter Specialists) in their local language."
+    ],
+    "eligibility": [
+      "All farmers across India can avail the services of Kisan Call Centers."
+    ],
+    "benefits": [
+      "Free-of-cost information and advisory services to farmers.",
+      "Access to expert advice from agricultural graduates (Farm Tele Advisors) and Subject Matter Specialists (SMS) on a wide range of agricultural topics.",
+      "Information and solutions provided in 22 local languages.",
+      "Timely updates and solutions for farming-related problems, helping farmers make informed decisions.",
+      "Assistance regarding government schemes, market prices, weather forecasts, pest and disease management, and crop-specific advisories."
+    ],
+    "application_process": [
+      "Farmers can dial the toll-free number 1800-180-1551 or 14477 from any landline or mobile phone.",
+      "The call is routed to a Kisan Call Center agent (Farm Tele Advisor - FTA), who is usually an agriculture graduate.",
+      "The FTA attempts to answer the farmer's query in the local language.",
+      "If the FTA cannot resolve the query, the call is seamlessly transferred to a Subject Matter Specialist (SMS) located at a research institution, Krishi Vigyan Kendra (KVK), or District Agriculture Office, who provides expert advice.",
+      "Queries are recorded and solutions are provided instantaneously or within a stipulated time frame."
+    ],
+    "funding": "The Kisan Call Center scheme is 100% centrally sponsored by the Ministry of Agriculture & Farmers Welfare, Government of India. Funds are allocated annually in the Union Budget for its operation and maintenance.",
+    "contact_info": "Toll-free numbers: 1800-180-1551 or 14477",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "mKisan",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "06-05-2015",
+    "objectives": [
+      "To empower farmers by providing timely, relevant, and personalized agricultural information and advisories directly to their mobile phones via SMS.",
+      "To bridge the information gap between agricultural scientists, researchers, government agencies, and farmers.",
+      "To enhance agricultural productivity and profitability by disseminating knowledge on modern farming practices, weather updates, market prices, and pest/disease management.",
+      "To disseminate information on various government schemes, programs, and natural calamity alerts to ensure farmers are well-informed and can make timely decisions.",
+      "To facilitate two-way communication where farmers can also interact (via Kisan Call Centers linked to mKisan) for specific queries."
+    ],
+    "eligibility": "All farmers across India who have a registered mobile number (feature phone or smartphone) are eligible. Registration of mobile numbers is done through various government agricultural channels.",
+    "benefits": [
+      "Free-of-cost, personalized, and location-specific agricultural advisories delivered directly to farmers' mobile phones.",
+      "Timely information on weather forecasts and warnings (e.g., heavy rain, drought, frost, heatwave).",
+      "Updates on market prices (Mandi prices) for various crops, helping farmers make informed decisions about selling their produce.",
+      "Guidance on best farming practices, crop cultivation techniques, input management, and post-harvest management.",
+      "Advisories on pest and disease control measures and nutrient management.",
+      "Information regarding various government schemes, subsidies, and support programs relevant to agriculture, horticulture, animal husbandry, and fisheries.",
+      "Alerts related to natural calamities and measures to mitigate their impact."
+    ],
+    "application_process": "Farmers can register their mobile numbers to receive mKisan advisories through multiple channels:\n1.  **District Agriculture Offices (DAO):** Farmers can register their details and mobile numbers at their respective district agriculture offices.\n2.  **Krishi Vigyan Kendras (KVKs):** Local KVKs also facilitate farmer registration.\n3.  **Common Service Centers (CSCs):** Farmers can visit CSCs to register their mobile numbers for the service.\n4.  **Kisan Call Centers (KCC):** By calling the toll-free number 1800-180-1551, farmers can register their mobile numbers and specify their crop/animal interests to receive tailored advisories.\n5.  **Online Portal (Indirect):** While direct farmer registration on the mKisan portal is not the primary method, the portal aggregates data from various sources. Once registered through any of these channels, farmers start receiving SMS advisories in their preferred local language.",
+    "funding": "The mKisan platform and its services are an initiative of the Department of Agriculture & Farmers Welfare, Ministry of Agriculture & Farmers Welfare, Government of India. It is a Central Sector Scheme, implying that the operational costs and funding for this IT-enabled extension service are fully borne by the Central Government.",
+    "contact_info": "Kisan Call Center (KCC) Toll-Free Number: 1800-180-1551",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Jaivik Kheti",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "18-05-2015",
+    "objectives": [
+      "To promote organic farming through the cluster approach under the Paramparagat Krishi Vikas Yojana (PKVY).",
+      "To adopt Participatory Guarantee System (PGS) certification for organic produce, ensuring quality and authenticity.",
+      "To improve soil health and fertility, and enhance biodiversity through sustainable organic practices.",
+      "To reduce farmers' dependence on external and synthetic inputs, thereby lowering cultivation costs and increasing profitability.",
+      "To develop an integrated value chain for organic products, from input supply to marketing, ensuring better returns for farmers.",
+      "To create awareness among farmers about the benefits of organic farming and encourage its widespread adoption.",
+      "To provide financial assistance and support for organic input production and marketing activities."
+    ],
+    "eligibility": [
+      "Farmers who are willing to adopt organic farming practices and transition their land.",
+      "Farmers must be part of a cluster formed under the scheme, typically comprising a minimum of 20 hectares of cultivable land and at least 20-50 farmers.",
+      "The land must be free from chemical inputs for a specified conversion period or farmers must commit to transitioning to organic farming.",
+      "Farmers should be registered with the State Department of Agriculture or the designated implementing agency for the scheme."
+    ],
+    "benefits": [
+      "**Financial Assistance**: An incentive of Rs. 50,000 per hectare over a period of three years for adopting organic farming practices.",
+      "**Input Support**: Out of the financial assistance, Rs. 31,000 per hectare (over 3 years) is provided for the procurement of organic inputs such as seeds, organic fertilizers, bio-fertilizers, bio-pesticides, and for on-farm input production.",
+      "**Value Addition & Marketing Support**: Rs. 8,800 per hectare (over 3 years) is allocated for value addition, branding, packaging, and marketing of organic produce to fetch better prices.",
+      "**Cluster Formation & Capacity Building**: Support for forming Farmer Producer Organizations (FPOs) or Self-Help Groups (SHGs) for organic farming, along with extensive training and demonstrations on organic farming techniques, soil health management, and pest control.",
+      "**Certification Support**: Facilitation and financial assistance for Participatory Guarantee System (PGS) certification, which is a key component for authenticating organic produce.",
+      "**Market Linkages**: Assistance in creating direct market linkages for organic produce, helping farmers connect with buyers and achieve higher market prices."
+    ],
+    "application_process": [
+      "**Form Clusters**: Interested farmers need to organize themselves into clusters, typically consisting of 20 to 50 farmers with a minimum of 20 hectares of cultivable land.",
+      "**Registration**: The formed clusters must register with the State Department of Agriculture or the designated implementing agency at the district level (e.g., District Agriculture Officer).",
+      "**Develop Action Plan**: Each cluster, with the help of agricultural officials, prepares a detailed action plan for organic conversion, production, and marketing over a three-year period.",
+      "**Training & Implementation**: Farmers receive training on various organic farming practices, input production, and certification processes. They then begin implementing these practices on their farms as per the action plan.",
+      "**PGS Certification**: The cluster undergoes the Participatory Guarantee System (PGS) certification process, which involves peer review and verification to ensure organic integrity.",
+      "**Application Submission**: Farmers/clusters typically apply through the District Agriculture Officer or Block Agriculture Officer. Contacting the local State Agriculture Department is recommended for specific application forms and detailed procedures."
+    ],
+    "funding": "The scheme is a Centrally Sponsored Scheme (CSS) with the following funding pattern:\n- For General States: Central Government contributes 60%, and State Government contributes 40%.\n- For North-Eastern and Himalayan States: Central Government contributes 90%, and State Government contributes 10%.\n- For Union Territories: Central Government contributes 100%.",
+    "contact_info": "Farmers can contact their respective State Agriculture Department, District Agriculture Officer, or Block Agriculture Officer for detailed information and assistance regarding the scheme. Information is also available on the Ministry of Agriculture & Farmers Welfare website.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "e-Nam",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "04-10-2016",
+    "objectives": [
+      "To integrate agricultural produce market committees (APMCs) across India into a unified National Agriculture Market (NAM) platform.",
+      "To facilitate transparent, quality-based online trading and better price discovery for farmers' produce.",
+      "To provide farmers with more selling options and direct access to markets beyond their local mandis.",
+      "To rationalize transaction costs and procedures, ensuring fair returns to farmers.",
+      "To promote uniformity in agriculture marketing by streamlining procedures across integrated APMCs.",
+      "To provide real-time information on commodity prices, demand, and supply to all stakeholders.",
+      "To establish common trading parameters and quality standards across mandis.",
+      "To enable online payment directly into farmers' bank accounts, enhancing financial security and transparency."
+    ],
+    "eligibility": {
+      "For Farmers": [
+        "Must be registered with an APMC (mandi) that is integrated with the e-NAM platform.",
+        "Must possess valid KYC documents such as Aadhaar card, bank account details, and land records/cultivation proof."
+      ],
+      "For Traders/Buyers": [
+        "Must be registered with an APMC integrated with e-NAM or register directly on the e-NAM portal.",
+        "Must have valid trade licenses and KYC documents as per APMC rules."
+      ],
+      "For Commission Agents (Arhatiyas)": [
+        "Must be licensed and registered with an APMC integrated with e-NAM."
+      ],
+      "For Farmer Producer Organizations (FPOs)": [
+        "Can register and trade directly on the e-NAM platform on behalf of their member farmers."
+      ]
+    },
+    "benefits": {
+      "For Farmers": [
+        "**Better Price Realization**: Access to a wider market and competitive bidding from multiple buyers across various mandis/states, leading to better prices for their produce.",
+        "**Transparency**: Online, quality-based bidding system ensures fair and transparent transactions, minimizing exploitation by intermediaries.",
+        "**More Selling Options**: Freedom to sell their produce to buyers beyond their local mandi, enabling inter-mandi and inter-state trade.",
+        "**Online Payment**: Direct credit of sale proceeds to their bank accounts, reducing payment delays, cash handling risks, and ensuring timely payments.",
+        "**Reduced Marketing Costs**: Aims to streamline the supply chain by potentially reducing the layers of intermediaries and associated costs.",
+        "**Quality Assurance**: Access to assaying facilities for quality testing, ensuring fair valuation of produce based on its actual quality."
+      ],
+      "For Traders/Buyers": [
+        "**Wider Sourcing**: Access to a larger supply base of agricultural commodities from different regions and mandis.",
+        "**Reduced Procurement Costs**: Efficient online bidding and streamlined logistics.",
+        "**Standardized Quality**: Information on quality parameters helps in making informed purchase decisions and ensuring consistent quality.",
+        "**Bulk Trading**: Facility for bulk purchase from multiple mandis, improving efficiency for large buyers."
+      ],
+      "For Mandis/States": [
+        "**Increased Trade Volume**: Attraction of more buyers and sellers to the integrated mandis, potentially increasing mandi revenue.",
+        "**Modernization**: Upgradation of market infrastructure and introduction of digital services and processes.",
+        "**Efficient Management**: Digital records of transactions, improving efficiency, accountability, and market governance."
+      ]
+    },
+    "application_process": {
+      "For Farmers": [
+        "**Registration**: Farmers need to register with their nearest e-NAM integrated APMC mandi. This typically involves providing KYC documents (Aadhaar, bank account details, land records).",
+        "**Arrival of Produce**: Bring their agricultural produce to the e-NAM integrated mandi for sale.",
+        "**Assaying**: The produce undergoes quality testing (assaying) at the mandi to determine its grade and quality parameters.",
+        "**Listing & Bidding**: The produce details (quantity, quality parameters) are uploaded on the e-NAM platform. Buyers from various locations then participate in online bidding.",
+        "**Acceptance & Payment**: The farmer can view bids in real-time and accept the best offer. Payment is made online and directly credited to the farmer's registered bank account."
+      ],
+      "For Traders/Buyers": [
+        "**Online Registration**: Traders/buyers need to register on the e-NAM portal (www.enam.gov.in) or through an e-NAM integrated mandi.",
+        "**KYC & License**: Submit required KYC documents and provide details of their valid trade license.",
+        "**Deposit**: Deposit the required earnest money deposit (EMD) or security deposit with the respective mandi/portal as per rules.",
+        "**Bidding**: Participate in online bidding for desired commodities listed on the platform.",
+        "**Settlement**: Upon successful bid, complete payment online and arrange for logistics to take delivery of the produce."
+      ]
+    },
+    "funding": "e-NAM is a 100% Central Sector Scheme, meaning the entire funding is provided by the Government of India. The Government of India provides financial assistance for the integration of APMCs with the e-NAM platform. This includes funding up to Rs. 75 Lakh per mandi for hardware, internet connectivity, assaying equipment, and other related infrastructure and expenses. The Small Farmers Agribusiness Consortium (SFAC) is the lead implementing agency for e-NAM.",
+    "contact_info": {
+      "Implementing Agency": "Small Farmers Agribusiness Consortium (SFAC)",
+      "Address": "NCUI Auditorium, 5th Floor, 3, Siri Institutional Area, August Kranti Marg, Hauz Khas, New Delhi - 110016",
+      "Email": "helpdesk-enam@sfac.nic.in",
+      "Toll-free Number": "1800-2700-224"
+    },
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Soil Health Card",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "01-09-2016",
+    "objectives": [
+      "To issue Soil Health Cards to all farmers across the country once in every two years to provide a basis to address nutrient deficiencies in an integrated manner.",
+      "To analyze and evaluate the nutrient status of cultivable land and recommend appropriate dosage of nutrients to farmers.",
+      "To diagnose soil health-related issues and provide advisories on soil amendments for problematic soils.",
+      "To promote Integrated Nutrient Management (INM) through judicious use of chemical fertilizers along with organic manures and bio-fertilizers.",
+      "To help farmers improve soil fertility, increase productivity, and ensure sustainability of agricultural production.",
+      "To prevent the indiscriminate use of fertilizers and reduce the cost of cultivation."
+    ],
+    "eligibility": "All farmers, irrespective of landholding size, who own agricultural land in India are eligible to receive a Soil Health Card.",
+    "benefits": [
+      "Farmers receive a personalized 'Soil Health Card' for their land parcel once every two years.",
+      "The card provides detailed information on the status of 12 parameters of soil: pH, Electrical Conductivity (EC), Organic Carbon (OC), Nitrogen (N), Phosphorus (P), Potassium (K), Sulphur (S), Zinc (Zn), Iron (Fe), Copper (Cu), Manganese (Mn), and Boron (B).",
+      "It offers crop-wise recommendations on the dosage of essential nutrients and fertilizers required for optimal yield.",
+      "Advisory on soil amendments for problematic soils (e.g., acidic or alkaline soils).",
+      "Helps farmers make informed decisions about fertilizer application, leading to balanced nutrient use, increased farm productivity, and reduced input costs.",
+      "Promotes sustainable agricultural practices and environmental protection by preventing overuse of chemical fertilizers."
+    ],
+    "application_process": "Farmers do not need to apply individually for the Soil Health Card scheme. The process is systematically carried out by the State Agriculture Departments, Krishi Vigyan Kendras (KVKs), and village-level agencies:\n1.  **Soil Sample Collection:** Trained personnel from the agriculture department or local agencies collect soil samples from farmers' fields in a grid-based pattern (e.g., 2.5 ha in rainfed areas and 10 ha in irrigated areas).\n2.  **Soil Testing:** These samples are sent to various soil testing laboratories (STLs) \u2013 static, mobile, or village-level STLs \u2013 for analysis of 12 soil parameters.\n3.  **Data Generation & Upload:** The test results, along with crop-wise fertilizer recommendations, are compiled and uploaded onto the national Soil Health Card portal.\n4.  **Card Generation & Distribution:** Soil Health Cards are generated based on the uploaded data, printed, and distributed to farmers at their doorstep or through local camps.\n5.  **Farmer Access:** Farmers can also view and download their Soil Health Card from the official SHC portal (soilhealth.gov.in) using their registration details, Aadhar number (if linked), or land details.",
+    "funding": "The Soil Health Card scheme is a Centrally Sponsored Scheme. The funding pattern typically follows the standard for Centrally Sponsored Schemes:\n-   **60:40 share** between the Central Government and State Governments for general category states.\n-   **90:10 share** between the Central Government and State Governments for North Eastern and Himalayan states.\n-   **100% Central Assistance** for Union Territories.\nFunds are provided for various components including soil sample collection, testing in laboratories, generation and distribution of Soil Health Cards, establishment of new Static/Mobile/Village Level Soil Testing Labs, and training/demonstrations.",
+    "contact_info": "Ministry of Agriculture & Farmers Welfare, Government of India. Farmers can also contact their respective State Agriculture Department, District Agriculture Office, or nearest Krishi Vigyan Kendra (KVK) for scheme-related queries.",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "launch_date": "05-08-2017",
+    "objectives": [
+      "To provide financial support to farmers suffering crop loss/damage arising out of unforeseen events.",
+      "To stabilize farmers' income to ensure their continuance in farming.",
+      "To encourage farmers to adopt innovative and modern agricultural practices.",
+      "To ensure flow of credit to the agriculture sector.",
+      "To protect farmers from the vagaries of nature through comprehensive risk coverage."
+    ],
+    "eligibility": [
+      "All farmers including sharecroppers and tenant farmers growing the notified crops in the notified areas are eligible for coverage.",
+      "Compulsory Coverage: Farmers who have availed Seasonal Agricultural Operations (SAO) loans from financial institutions (KCC/Crop Loan) for the notified crops are compulsorily covered under the scheme.",
+      "Voluntary Coverage: Farmers who have not availed SAO loans can voluntarily opt for the scheme by approaching bank branches, Common Service Centres (CSCs), or insurance agents/companies."
+    ],
+    "benefits": [
+      "**Uniform Premium Rates for Farmers:**",
+      "- Kharif Food Crops (Paddy, Maize, Jowar, Bajra, Ragi, etc.) and Oilseeds: 2% of sum insured or actuarial rate, whichever is less.",
+      "- Rabi Food Crops (Wheat, Barley, Gram, Lentil, Rapeseed, Mustard, etc.) and Oilseeds: 1.5% of sum insured or actuarial rate, whichever is less.",
+      "- Annual Commercial/Horticultural Crops: 5% of sum insured or actuarial rate, whichever is less.",
+      "**Premium Subsidy:** The difference between the actuarial premium and the farmers' premium contribution is borne equally by the Central and State Governments (on a 50:50 basis). For North Eastern States, the Central Government's share is 90% and the State Government's share is 10%.",
+      "**Comprehensive Risk Cover:** Provides cover for yield losses due to non-preventable natural risks from pre-sowing to post-harvest, including:",
+      "- Prevented Sowing/Planting/Germination Risk: Inability to sow/plant due to adverse weather conditions.",
+      "- Standing Crop (Sowing to Harvesting): Comprehensive risk cover for yield losses due to natural fire, lightning, storm, hailstorm, cyclone, typhoon, tempest, hurricane, tornado, floods, inundation, landslides, drought, dry spells, pests, and diseases.",
+      "- Localized Calamities: Loss/damage to crops resulting from occurrence of localized perils like hailstorm, landslide, inundation, and cloudburst.",
+      "- Post-harvest Losses: Coverage for maximum period of 14 days from harvesting for those crops which are required to be dried in cut & spread condition in the field, against specific perils of cyclone, cyclonic rains, unseasonal rains, and hailstorm."
+    ],
+    "application_process": [
+      "**For Loanee Farmers:**",
+      "- Automatically covered by their bank/financial institution if they have availed a crop loan for notified crops.",
+      "- Farmers can opt out of the scheme by submitting a declaration to their bank within the specified deadline (usually 7 days prior to the cut-off date for enrolment).",
+      "**For Non-Loanee Farmers:**",
+      "- Can apply voluntarily through various channels: bank branches, Common Service Centres (CSCs), authorized insurance agents, or directly via the PMFBY portal (www.pmfby.gov.in).",
+      "- **Required Documents:** Aadhaar card, bank passbook, land records (Khasra No./Survey No.), sowing certificate/declaration from a competent authority (for voluntary farmers), and any other document as specified by the implementing agency.",
+      "- Applications must be submitted before the cut-off date for enrollment, which is notified by the respective State Government for each crop and season."
+    ],
+    "funding": "The premium subsidy (difference between the actuarial premium and the farmers' payable premium) is borne equally by the Central Government and the respective State Government on a 50:50 basis. For North Eastern States, the Central Government's share is 90%, and the State Government's share is 10%.",
+    "contact_info": "Farmers can contact their nearest agricultural department office, district-level agriculture officer, financial institutions (banks), or the customer care number provided on the PMFBY portal (www.pmfby.gov.in).",
+    "source": "agriwelfare.gov.in",
+    "link": "https://agriwelfare.gov.in/en/Major"
+  },
+  {
+    "name": "Kisan Credit Card scheme",
+    "ministry": "Ministry of Finance (Department of Financial Services)",
+    "launch_date": "August 1998",
+    "objectives": [
+      "To provide adequate and timely credit support from the banking system to farmers for their cultivation and other needs under a single window.",
+      "To meet the short-term credit requirements for cultivation of crops.",
+      "To cover post-harvest expenses.",
+      "To provide credit for produce marketing loans.",
+      "To cater to consumption requirements of farmer households.",
+      "To meet working capital needs for maintenance of farm assets and activities allied to agriculture (e.g., dairy, poultry, fisheries).",
+      "To provide investment credit requirements for agriculture and allied activities (e.g., purchase of farm machinery, development of irrigation facilities)."
+    ],
+    "eligibility": [
+      "Individual Farmers / Joint borrowers who are owner cultivators.",
+      "Tenant Farmers, Oral Lessees & Share Croppers.",
+      "Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers, including tenant farmers and share croppers.",
+      "Farmers involved in allied activities (e.g., fisheries, animal husbandry) can also avail KCC for working capital needs for these activities."
+    ],
+    "benefits": [
+      "Credit facility available for both production and investment needs (short-term and medium/long-term loans).",
+      "Short-term crop loans up to Rs. 3 lakh are available at a concessional interest rate of 7% per annum.",
+      "Additional interest subvention of 3% for prompt repayment, effectively reducing the interest rate to 4% per annum for such farmers.",
+      "Flexibility in drawing funds as per the cropping cycle and repayment as per the harvest and marketing period.",
+      "Coverage under Pradhan Mantri Fasal Bima Yojana (PMFBY) is mandatory for eligible crops grown by KCC holders in notified areas.",
+      "KCC holders are generally covered under Personal Accident Insurance Scheme (PAIS) for death and permanent disability (Rs. 50,000) and other risks (Rs. 25,000) (subject to bank's policy).",
+      "Simplification of documentation and disbursement procedures.",
+      "Revolving cash credit facility."
+    ],
+    "application_process": [
+      "Approach any Commercial Bank, Regional Rural Bank (RRB), or Cooperative Bank operating in their area.",
+      "Obtain and fill the simplified one-page KCC application form.",
+      "Submit required documents: identity proof (Aadhaar Card, PAN Card, Voter ID, Driving License), address proof (utility bills, Aadhaar Card), and land records (Patta, Khasra, B1, etc.).",
+      "The bank verifies the land records and the farmer's eligibility.",
+      "Based on the land holding, cropping pattern, and scale of finance, the credit limit is sanctioned.",
+      "Upon sanction, the Kisan Credit Card is issued to the farmer, enabling them to withdraw funds as needed.",
+      "Online application facilities are also available through respective bank portals or common service centres (CSCs)."
+    ],
+    "funding": "The loans under KCC are disbursed by Commercial Banks, Regional Rural Banks, and Cooperative Banks. The Government of India provides interest subvention to these banks to offer loans at concessional rates to farmers. For short-term crop loans up to Rs. 3 lakh, the Central Government provides 2% interest subvention and an additional 3% subvention for prompt repaying farmers.",
+    "contact_info": "Farmers can contact their nearest branch of Commercial Banks, Regional Rural Banks, or Cooperative Banks. Further information can be sought from NABARD or the Department of Financial Services, Ministry of Finance.",
+    "source": "services.india.gov.in",
+    "link": "https://services.india.gov.in/service/detail/major-schemes-for-farmers-1"
+  },
+  {
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-Kisan)",
+    "ministry": "N/A",
+    "launch_date": "N/A",
+    "objectives": [
+      "Supplement the financial needs of Small and Marginal farmers (SMFs) in procuring various inputs to ensure proper crop health and appropriate yields, commensurate with the anticipated farm income at the end of each crop cycle.",
+      "Protect SMFs from falling into the clutches of moneylenders for meeting expenses and ensure their continuance in farming activities.",
+      "Ensuring economic stability and encouraging agricultural productivity.",
+      "Verifying the identity of beneficiaries to ensure they meet eligibility criteria and receive timely disbursements of financial aid."
+    ],
+    "eligibility": "Eligible landholding Small and Marginal farmers (SMFs) families",
+    "benefits": [
+      "Direct payment of Rs. 6000 per year, transferred in three equal installments of Rs. 2000 each every four months, into Aadhar ceded bank accounts."
+    ],
+    "application_process": "Farmers may register for the scheme by providing necessary details. Farmers can complete their Know Your Customer (KYC) process online. Applicants can track the progress of their submissions by entering registration details. All related services are 'Fully Online'.",
+    "funding": "N/A",
+    "contact_info": "N/A",
+    "source": "services.india.gov.in",
+    "link": "https://services.india.gov.in/service/detail/major-schemes-for-farmers-1"
+  },
+  {
+    "name": "PM-KISAN Scheme",
+    "ministry": null,
+    "launch_date": "01-12-2018",
+    "objectives": [
+      "To provide income support of 6,000/- per year to all land holding farmer families."
+    ],
+    "eligibility": [
+      "All land holding farmer families.",
+      "Definition of family for the scheme is husband, wife and minor children.",
+      "Farmer families are identified by State Government and UT administration as per scheme guidelines.",
+      "Excluded Categories:",
+      "All Institutional Land holders.",
+      "Former and present holders of constitutional posts.",
+      "Former and present Ministers/ State Ministers and former/present Members of LokSabha/ RajyaSabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.",
+      "All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking Staff /Class IV/Group D employees).",
+      "All superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more (Excluding Multi Tasking Staff / Class IV/Group D employees) of above category.",
+      "All Persons who paid Income Tax in last assessment year.",
+      "Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+      "Farmers who acquired land ownership after 01-02-2019 (benefits temporarily withheld until physical verification).",
+      "Cases where more than one family member is receiving benefits (e.g., both husband and wife, an adult member and minor, etc.) (benefits temporarily withheld until physical verification)."
+    ],
+    "benefits": [
+      "Income support of 6,000/- per year in three equal installments (2,000 each).",
+      "Funds directly transferred to the bank accounts of the beneficiaries."
+    ],
+    "application_process": [
+      "New Farmer Registration on the PMKISAN Portal.",
+      "e-KYC is MANDATORY for PMKISAN Registered Farmers. OTP Based eKYC is available on PMKISAN Portal or nearest CSC centres may be contacted for Biometric based eKYC.",
+      "Services available for registered farmers include Edit / Update Self Registration, Status of Self Registered Farmer/ CSC Farmers, Update Missing Information, Online Refund, Voluntary Surrender of PM Kisan Benefits, Voluntary Surrender Revocation, State Transfer Request."
+    ],
+    "funding": "Central Sector scheme with 100% funding from Government of India.",
+    "contact_info": [
+      "Kisan-eMitra chatbot",
+      "Helpdesk - Query Form"
+    ],
+    "source": "PM-KISAN Portal",
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "Financing Facility Under Agriculture Infrastructure",
+    "ministry": null,
+    "launch_date": null,
+    "objectives": [
+      "To mobilize a medium - long term debt financing facility for investment in viable projects for post-harvest management infrastructure and community farming assets.",
+      "To provide financial support to farmers, Primary Agricultural Credit Societies (PACS), Farmers Producers Organizations (FPOs), Self Help Groups (SHGs), entrepreneurs, startups, and other entities for creating agricultural infrastructure.",
+      "To drive rural entrepreneurship and generate employment opportunities in rural areas.",
+      "To improve post-harvest infrastructure in the country, thereby reducing post-harvest losses and increasing value realization for farmers.",
+      "To facilitate modernization and strengthen the agricultural value chain."
+    ],
+    "eligibility": [
+      "Primary Agricultural Credit Societies (PACS)",
+      "Marketing Cooperative Societies",
+      "Farmers Producers Organizations (FPOs)",
+      "Self Help Groups (SHGs)",
+      "Farmers",
+      "Joint Liability Groups (JLGs)",
+      "Multipurpose Cooperative Societies",
+      "Agri-entrepreneurs",
+      "Startups",
+      "Central/State Agencies or Local Bodies sponsored Public Private Partnership (PPP) Projects",
+      "Federation of SHGs",
+      "Urban and rural local bodies",
+      "State Agencies",
+      "Individual entrepreneurs"
+    ],
+    "benefits": [
+      "**Interest Subvention**: 3% per annum on loans up to a limit of Rs. 2 crore. This subvention is available for a maximum period of 7 years.",
+      "**Credit Guarantee**: Coverage under Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) for eligible borrowers up to a loan amount of Rs. 2 crore. The government pays the fee for this coverage.",
+      "**Loan Moratorium**: Moratorium for repayment may vary from 6 months to 2 years.",
+      "**Types of Projects Covered**: Loans for a wide range of agriculture infrastructure projects including: cold storage, warehouses, silos, assaying units, grading and sorting units, processing units, logistics facilities, primary processing centers, ripening chambers, organic inputs production units, bio-stimulant production units, integrated pack-houses, supply chain infrastructure for clusters of crops, e-marketing platforms, smart and precision agriculture infrastructure, drones, AI/IoT solutions for agriculture, etc."
+    ],
+    "application_process": [
+      "**Registration and Application**: Applicants register and submit their project proposal online through the AIF portal (www.aif.moa.gov.in or aif.nabard.org).",
+      "**Bank Selection**: Applicants select an eligible lending institution (e.g., Commercial Banks, Cooperative Banks, Regional Rural Banks, Small Finance Banks, NBFCs, NABARD, NCDC) to process their loan application.",
+      "**Project Appraisal**: The selected lending institution appraises the project's viability and creditworthiness.",
+      "**Loan Sanction & Disbursement**: Upon approval, the bank sanctions and disburses the loan.",
+      "**Benefit Automation**: Interest subvention and credit guarantee benefits are automatically linked to the sanctioned loan through the AIF portal."
+    ],
+    "funding": "This is a Central Sector Scheme with a fund size of Rs. 1 lakh crore. The loans are disbursed by scheduled commercial banks, cooperative banks, RRBs, small finance banks, NBFCs, etc. The Central Government provides the interest subvention and credit guarantee support to ease the financial burden on beneficiaries.",
+    "contact_info": "Official portal: https://aif.moa.gov.in/ and https://aif.nabard.org. Helpline numbers and email support details are available on the official portals.",
+    "source": "PM-KISAN Portal",
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "Campaign for Saturation of all PM KISAN beneficiaries with Kisan Credit Cards (KCC)",
+    "ministry": null,
+    "launch_date": null,
+    "objectives": [
+      "To provide timely and adequate short-term credit to farmers for their cultivation needs and other allied activities.",
+      "To bring all eligible beneficiaries of the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme under the institutional credit fold.",
+      "To simplify the process of obtaining Kisan Credit Cards (KCC) for PM-KISAN beneficiaries by reducing documentation and processing time.",
+      "To reduce the farmers' dependence on informal sources of credit (money lenders) for their agricultural requirements.",
+      "To enhance the financial inclusion of farmers and integrate them into the formal banking system."
+    ],
+    "eligibility": [
+      "All beneficiaries registered under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme.",
+      "Farmers involved in agriculture, allied activities (like animal husbandry, dairying, poultry, pisciculture, beekeeping, etc.), and fishing activities.",
+      "Farmers must possess land records in their name, either individually or jointly, or be tenant farmers, oral lessees, or sharecroppers."
+    ],
+    "benefits": [
+      "Access to short-term crop loans for cultivation expenses and working capital for allied activities.",
+      "Access to term loans for investment credit needs in agriculture and allied activities.",
+      "Interest Subvention of 2% per annum on crop loans up to Rs. 3 lakh.",
+      "Additional Interest Subvention of 3% per annum for prompt repayment, making the effective interest rate 4% per annum for loans up to Rs. 3 lakh.",
+      "Waiver of processing fee, inspection fee, and ledger folio charges for KCC loans up to Rs. 3 lakh sanctioned under the interest subvention scheme.",
+      "Coverage under the Personal Accident Insurance Scheme (PAIS) for KCC holders (optional, with nominal premium).",
+      "Flexible repayment schedule based on crop harvest and marketing period.",
+      "Issuance of ATM-enabled RuPay KCC cards for convenient withdrawals and transactions."
+    ],
+    "application_process": [
+      "**Approach Bank Branch**: PM-KISAN beneficiaries should approach the bank branch where they have their PM-KISAN account, or any other Commercial Bank, Cooperative Bank, or Regional Rural Bank (RRB) in their area.",
+      "**Fill Simplified Application Form**: Farmers need to fill a simplified one-page KCC application form, which is often available at bank branches or can be downloaded from the PM-KISAN portal (pmkisan.gov.in) or respective bank websites.",
+      "**Document Submission**: Submit the required documents along with the application form. These typically include:",
+      "  - Copy of PM-KISAN acknowledgement/registration number.",
+      "  - Land records (Pattadar Passbook/Land Holding Certificate/Khasra/Khatauni).",
+      "  - Identity Proof (Aadhaar Card, Voter ID, PAN Card, Passport, etc.).",
+      "  - Address Proof (Aadhaar Card, Utility Bills, etc.).",
+      "  - Passport-size photographs.",
+      "  - An affidavit/self-declaration stating that the applicant does not have an existing KCC loan from any other bank.",
+      "**Bank Processing**: The bank will verify the application and submitted documents, assess the credit eligibility based on land holding and cropping pattern, and sanction the KCC.",
+      "**Special Drives/Camps**: Farmers can also apply during special KCC saturation drives and camps often organized by banks in coordination with state government departments and district administrations to facilitate easy application and sanction."
+    ],
+    "funding": "The interest subvention provided on KCC loans is fully borne by the Central Government under the Interest Subvention Scheme (ISS). The actual credit is disbursed by various financial institutions including Commercial Banks, Cooperative Banks, and Regional Rural Banks (RRBs).",
+    "contact_info": "For application and scheme details, contact your nearest bank branch (Commercial Bank, Cooperative Bank, or RRB). For general queries related to PM-KISAN beneficiaries, contact the PM-KISAN Helpline: 155261 / 011-24300606. For policy-level queries, refer to the Ministry of Agriculture & Farmers Welfare.",
+    "source": "PM-KISAN Portal",
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "National Agriculture Market (eNAM)",
+    "ministry": "Ministry of Agriculture and Farmers\u2019 Welfare, Government of India",
+    "launch_date": "Launch of e-NAM Platform of Platforms (PoP) on 14th July 2022 by Honourable Union Agriculture Minister.",
+    "objectives": [
+      "To network existing APMC mandis to create a unified national market for agricultural commodities.",
+      "To promote uniformity in agriculture marketing by streamlining procedures across integrated markets.",
+      "To remove information asymmetry between buyers and sellers.",
+      "To promote real time price discovery based on actual demand and supply through transparent online bidding.",
+      "To facilitate pan-India trade in agriculture commodities.",
+      "To provide better price discovery through transparent auction process based on quality of produce (post assaying).",
+      "To ensure timely online payment directly to farmers' bank accounts.",
+      "To provide farmers with more marketing channels and options, increasing their access to markets.",
+      "To reduce transaction costs for farmers and buyers by minimizing the involvement of intermediaries.",
+      "To promote electronic payments and reduce reliance on cash transactions in agricultural trade.",
+      "To provide quality-based trading facilitated by assaying infrastructure at integrated mandis."
+    ],
+    "eligibility": [
+      "Farmers: Can avail trade facilities, receive payments directly to their bank accounts, and access a wider market for their produce.",
+      "Farmers Producer Organizations (FPOs): Can register and trade directly on the eNAM platform, including inter-mandi and inter-state trade, often from their aggregation points.",
+      "Traders (within and across states): Can register, bid, and procure commodities from multiple mandis/locations across the country.",
+      "Existing APMC mandis: Eligible for integration into the platform, provided they meet the required infrastructure and connectivity criteria.",
+      "Commission Agents (Kaccha Arhtiya): Can register on eNAM, but their role is streamlined, with payments to farmers often bypassing them directly.",
+      "Service Providers: Can apply for empanelment for integration with the eNAM Platform of Platforms (PoP) to offer services like logistics, warehousing, quality assaying, and financial services."
+    ],
+    "benefits": [
+      "Access to a transparent and competitive trading system for agricultural commodities.",
+      "Better price discovery for produce due to increased competition from a wider pool of buyers.",
+      "Timely online payment for farmers, directly credited to their bank accounts.",
+      "Facility for farmers to avail partial payment in cash (as per state limits) and the remaining in their bank account, ensuring financial flexibility.",
+      "Creation of a unified national market for agricultural commodities, enabling seamless trade across states.",
+      "Removal of information asymmetry between market participants, providing access to real-time prices and market intelligence.",
+      "Promotes real-time price discovery based on demand and supply across multiple markets.",
+      "Enables inter-state trade for various agricultural commodities, expanding market reach for farmers and buyers.",
+      "Ease of Doing Business for farmers and traders through online processes.",
+      "Reduced post-harvest losses due to efficient market linkage and better price realization.",
+      "Availability of quality assaying infrastructure at integrated mandis, leading to quality-based pricing.",
+      "Access to various value-added services (logistics, warehousing, financing) through the eNAM PoP."
+    ],
+    "application_process": "The application process varies slightly depending on the user type:\n\n1.  **For Farmers**: Farmers do not register directly on eNAM. Instead, they get onboarded through their respective APMC mandis once the mandi is integrated with eNAM. They bring their produce to the integrated mandi, where it is weighed, assayed for quality, and then listed for online bidding. Payments are directly deposited into their registered bank accounts. Farmers can also download and use the eNAM mobile app to view prices and check payment status.\n\n2.  **For FPOs**: FPOs can register directly on the eNAM portal (https://enam.gov.in/web/fpo-registration). They need to provide details such as FPO name, registration number, contact person, bank details, etc. Once registered, they can upload their produce details from their aggregation points or warehouses and participate in online trading, including inter-mandi/inter-state trade.\n\n3.  **For Traders/Buyers**: Interested traders and buyers need to register on the eNAM portal (https://enam.gov.in/web/trader-registration). They are required to provide their trade license details, PAN, GSTIN, bank account information, and other relevant documents. Upon successful registration and verification, they can participate in online bidding for agricultural commodities listed across integrated mandis.\n\n4.  **For APMC Mandis**: State/UT governments submit proposals to the Ministry of Agriculture & Farmers Welfare for the integration of their APMC mandis into the eNAM platform. Mandis need to fulfill certain criteria regarding infrastructure (e.g., assaying labs, weighing bridges, internet connectivity) and commit to streamlining their marketing procedures.\n\n5.  **For Service Providers (under PoP)**: Service Providers looking to integrate their services (logistics, warehousing, quality assaying, financial services, information services) with the eNAM Platform of Platforms apply for empanelment through specific tenders, Expressions of Interest (EOIs), or Request for Quotations (RFQs) issued by the Small Farmers Agribusiness Consortium (SFAC) or the Ministry of Agriculture & Farmers Welfare.",
+    "funding": "The National Agriculture Market (eNAM) is a Central Sector Scheme, which means it is 100% funded by the Government of India. The Small Farmers Agribusiness Consortium (SFAC), under the Ministry of Agriculture and Farmers' Welfare, is the nodal implementing agency for eNAM. Initially, the scheme provided financial assistance of up to Rs. 30 lakhs per APMC mandi for hardware, internet infrastructure, assaying equipment, and related software installation, as well as personnel training. The operational costs and ongoing development of the platform are also borne by the Central Government, primarily through SFAC's budget allocations.",
+    "contact_info": "Toll-Free No. / e-NAM Helpdesk No.: 1800 270 0224",
+    "source": "eNAM Portal",
+    "link": "https://enam.gov.in/web/"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "backend",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/src/index.js"
+    },
+  "dependencies": {
+    "@google/adk": "^0.2.1",
+    "@google/adk-devtools": "^0.2.1",
+    "@google/genai": "^1.33.0",
+    "@hono/node-server": "^1.19.6",
+    "dotenv": "^17.2.3",
+    "firebase-admin": "^13.6.0",
+    "form-data": "^4.0.5",
+    "hono": "^4.11.1",
+    "mime-types": "^3.0.2",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/mime-types": "^3.0.1",
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3"
+  }
+}
